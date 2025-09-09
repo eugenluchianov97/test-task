@@ -1,0 +1,4 @@
+GET api/orders?tag_id=6&status=pending
+
+Параметры:
+tags_ids[] -
